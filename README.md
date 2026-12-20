@@ -1,6 +1,6 @@
 # Mama Le General Shop: python_shop_report
 
-A beginner-friendly Python project built around one week of sales and stock data from a small general shop in Kayole, Nairobi. It was created for **Cohort 9, Python Basics Weeks 2 and 3**, and covers the core building blocks of the language using only plain Python.
+A beginner-friendly Python project built around one week of sales and stock data from a small general shop in Kayole, Nairobi. It covers the core building blocks of the language using only plain Python.
 
 ## About the project
 
