@@ -46,7 +46,7 @@ All amounts are in Kenyan shillings (KES).
 
 1. Open `Cohort_9_Python_week_2_and_week_3_Practise_Project.ipynb` in Jupyter Notebook, JupyterLab, Google Colab or VS Code.
 2. **Make a copy** of the notebook before editing. Do not edit the original.
-3. Run the data cell first (Shift + Enter).
+3. Run the data in the first cell first (Shift + Enter).
 4. Answer each question in the empty code cell beneath it.
 5. Work **in order**. Later questions build on earlier changes.
 6. If something breaks, use **Kernel → Restart & Run All** to start fresh.
@@ -93,3 +93,6 @@ Restock:       Eggs (tray), Soap Bar, Tea Leaves 250g
 | Week total (D4) | KES 7,590 |
 | Wanjiru's spend (F4) | KES 2,175 |
 | Never-sold products (E8) | 'Salt 1kg' |
+
+##Article to read
+[Turning a Week of Sales into One Python Report](https://dev.to/lucy_anyango_d6aa9788c23a/turning-a-week-of-sales-into-one-python-report-1hoj)
