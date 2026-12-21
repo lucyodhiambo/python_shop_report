@@ -94,5 +94,5 @@ Restock:       Eggs (tray), Soap Bar, Tea Leaves 250g
 | Wanjiru's spend (F4) | KES 2,175 |
 | Never-sold products (E8) | 'Salt 1kg' |
 
-##Article to read
+## Article to read
 [Turning a Week of Sales into One Python Report](https://dev.to/lucy_anyango_d6aa9788c23a/turning-a-week-of-sales-into-one-python-report-1hoj)
