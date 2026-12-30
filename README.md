@@ -1,14 +1,18 @@
 # Mama Le General Shop: python_shop_report
 
-A beginner-friendly Python project built around one week of sales and stock data from a small general shop in Kayole, Nairobi. It covers the core building blocks of the language using only plain Python.
+A weekly sales report for a small general shop in Kayole, Nairobi, built in plain Python. It turns one week of sales and stock data into a printed report covering revenue, profit, best day, top product, top customer and what to restock.
 
-## About the project
+## What I built
 
-The notebook contains data for a fictional shop, **Mama Le General Shop**: nine products, 18 sales across six trading days, and a handful of regular customers. Learners answer a series of questions on this data, starting with simple string and number work and ending with a complete weekly business report.
+A notebook that analyses one week of data for a fictional shop, **Mama Le General Shop**: nine products, 18 sales across six trading days, and six regular customers. It works from basic strings and numbers up to a complete weekly business report, using only plain Python.
 
-No files need to be opened and no libraries need to be installed. All the data lives in Python lists, dictionaries and tuples inside the notebook.
+No files need to be opened and no libraries need to be installed. All the data lives in lists, dictionaries and tuples inside the notebook.
 
-## Concepts practised
+## What I found
+
+The shop took in KES 7,590 and made KES 1,210 profit. Saturday was the best day (KES 1,750), Milk 500ml was the top product (13 units), and Wanjiru was the top customer (KES 2,175). Eggs, Soap Bar and Tea Leaves are running low and need restocking.
+
+## What I used
 
 - Variables, strings (f-strings, `len`, `.upper()`) and arithmetic
 - Lists, tuples and slicing (including tuple immutability)
@@ -42,18 +46,15 @@ All amounts are in Kenyan shillings (KES).
 | F | Functions | F1 to F6 |
 | G | Mini project: the weekly report | G1 to G7 |
 
-## Getting started
+## How to run
 
-1. Open `Cohort_9_Python_week_2_and_week_3_Practise_Project.ipynb` in Jupyter Notebook, JupyterLab, Google Colab or VS Code.
-2. **Make a copy** of the notebook before editing. Do not edit the original.
-3. Run the data in the first cell first (Shift + Enter).
-4. Answer each question in the empty code cell beneath it.
-5. Work **in order**. Later questions build on earlier changes.
-6. If something breaks, use **Kernel → Restart & Run All** to start fresh.
+1. Open `Cohort_9_Python_week_2_and_week_3_Practise_Project.ipynb` in VS Code.
+2. Choose **Kernel → Restart & Run All**.
+3. The weekly report prints at the bottom of the notebook.
 
-Requires Python 3.6 or later (for f-strings).
+Requires Python 3.6 or later (for f-strings). The cells depend on each other, so they run in order.
 
-## Things to know
+## Notes on the code
 
 - **Order matters.** C2 changes the Sugar 1kg price to 175 and C3 adds a new product, Salt 1kg. Many later answers, such as the week total and the "never sold" set in E8, depend on these changes.
 - **`record_sale` changes the data.** The function in F6 reduces stock in the real `products` dictionary, so run it only once. If the numbers look wrong, restart and run all cells.
@@ -84,15 +85,13 @@ Restock:       Eggs (tray), Soap Bar, Tea Leaves 250g
 ========================================
 ```
 
-## Key results to check your work against
-
-| Check | Expected |
+| Result | Value |
 |---|---|
-| Total items sold (B4) | 47 |
-| Cash vs M-Pesa sales (D3) | 9 and 9 |
-| Week total (D4) | KES 7,590 |
-| Wanjiru's spend (F4) | KES 2,175 |
-| Never-sold products (E8) | 'Salt 1kg' |
+| Total items sold | 47 |
+| Cash vs M-Pesa sales | 9 and 9 |
+| Week total | KES 7,590 |
+| Wanjiru's spend | KES 2,175 |
+| Never-sold products | Salt 1kg |
 
 ## Article to read
 [Turning a Week of Sales into One Python Report](https://dev.to/lucy_anyango_d6aa9788c23a/turning-a-week-of-sales-into-one-python-report-1hoj)
